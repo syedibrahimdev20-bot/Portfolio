@@ -1,0 +1,22 @@
+{
+  "name": "portfolio",
+  "version": "2.0.0",
+  "description": "Syed Ibrahim - AWS Cloud & DevOps Engineer Portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "nodemon backend/src/server.js",
+    "dev:frontend": "npx serve frontend -l 3000",
+    "start": "node backend/src/server.js",
+    "build": "echo 'No build step required for vanilla JS frontend'",
+    "test": "echo 'No tests specified'"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.0",
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

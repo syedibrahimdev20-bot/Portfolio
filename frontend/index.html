@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Syed Ibrahim - AWS Cloud & DevOps Engineer Portfolio. Building scalable cloud infrastructure, automating deployments, and exploring reliable DevOps engineering practices with AWS and modern automation tools.">
+  <meta name="keywords" content="AWS, Cloud Engineer, DevOps, Terraform, Docker, Kubernetes, GitLab CI/CD, Linux, Infrastructure as Code">
+  <meta name="author" content="Syed Ibrahim">
+  <meta name="theme-color" content="#060a10">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://syedibrahim.dev">
+  <meta property="og:title" content="Syed Ibrahim | AWS Cloud & DevOps Engineer">
+  <meta property="og:description" content="Building scalable cloud infrastructure, automating deployments, and exploring reliable DevOps engineering practices.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Syed Ibrahim | AWS Cloud & DevOps Engineer">
+  <meta name="twitter:description" content="Building scalable cloud infrastructure, automating deployments, and exploring reliable DevOps engineering practices.">
+
+  <title>Syed Ibrahim | AWS Cloud & DevOps Engineer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
+
+  <!-- Preconnect to external domains -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://api.github.com">
+
+  <!-- Google Fonts: Space Grotesk (display/technical) + Inter (body) + JetBrains Mono (labels/badges) -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+  <!-- Three.js -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.162.0/examples/jsm/"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skip link for keyboard/screen reader users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Page Load Overlay -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">
+      <span class="loader-bracket">&lt;</span>
+      <span class="loader-text">syed.ibrahim</span>
+      <span class="loader-bracket">/&gt;</span>
+    </div>
+    <div class="loader-bar"><span></span></div>
+    <p class="loader-status">Initializing infrastructure...</p>
+  </div>
+
+  <!-- WebGL Canvas Container for 3D Hero -->
+  <div id="hero-canvas-container" class="hero-canvas-container"></div>
+
+  <!-- Animated background layers -->
+  <div class="bg-atmosphere" aria-hidden="true">
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#home" class="nav-logo" aria-label="Go to homepage">
+        <span class="logo-icon" aria-hidden="true">☁️</span>
+        <span class="logo-text">SYED<span>.</span>IBRAHIM</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#home" class="nav-link" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Expertise</a></li>
+        <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#architecture" class="nav-link" role="menuitem">Architecture</a></li>
+        <li role="none"><a href="#workflow" class="nav-link" role="menuitem">Workflow</a></li>
+        <li role="none"><a href="#journey" class="nav-link" role="menuitem">Journey</a></li>
+        <li role="none"><a href="#github" class="nav-link" role="menuitem">GitHub</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <a href="./Syed_Ibrahim_Cloud_Engineer_Resume.pdf" class="btn btn-outline nav-resume" download>
+        <i data-lucide="download" aria-hidden="true"></i>
+        <span>Resume</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ============ SECTION 1: HERO / INTRODUCTION ============ -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-text reveal-up">
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 class="hero-title" id="hero-title">Syed Ibrahim</h1>
+          <h2 class="hero-role">
+            <span class="role-text">AWS Cloud &amp; DevOps Engineer</span>
+            <span class="role-cursor" aria-hidden="true"></span>
+          </h2>
+          <p class="hero-description reveal-up" style="transition-delay: 0.2s;">
+            Building scalable cloud infrastructure, automating deployments, and exploring reliable DevOps engineering practices with AWS and modern automation tools.
+          </p>
+
+          <div class="hero-badges reveal-up" style="transition-delay: 0.3s;" aria-label="Core technologies">
+            <span class="badge" data-tooltip="Amazon Web Services">AWS</span>
+            <span class="badge" data-tooltip="Infrastructure as Code">Terraform</span>
+            <span class="badge" data-tooltip="CI/CD Automation">GitLab CI/CD</span>
+            <span class="badge" data-tooltip="Containerization">Docker</span>
+            <span class="badge" data-tooltip="Container Orchestration">Kubernetes</span>
+            <span class="badge" data-tooltip="Linux Administration">Linux</span>
+          </div>
+
+          <div class="hero-actions reveal-up" style="transition-delay: 0.4s;">
+            <a href="#projects" class="btn btn-primary">
+              <i data-lucide="folder-open" aria-hidden="true"></i>
+              <span>View Projects</span>
+            </a>
+            <a href="./Syed_Ibrahim_Cloud_Engineer_Resume.pdf" class="btn btn-outline" download>
+              <i data-lucide="download" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-social reveal-up" style="transition-delay: 0.5s;">
+            <a href="https://github.com/syedibrahimdev20-bot" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+              <i data-lucide="github" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/syed-ibrahim-dev" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+              <i data-lucide="linkedin" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:syed.ibrahim.dev20@gmail.com" class="social-link" aria-label="Email Me">
+              <i data-lucide="mail" aria-hidden="true"></i>
+              <span>Email</span>
+            </a>
+          </div>
+
+          <div class="hero-status reveal-up" style="transition-delay: 0.6s;">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <span class="status-text">Open to Cloud & DevOps Opportunities</span>
+          </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator" aria-hidden="true">
+          <i data-lucide="mouse-pointer-2"></i>
+          <span>Scroll to explore</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 2: ABOUT ME ============ -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">About Me</p>
+          <h2 class="section-title" id="about-title">Cloud-Focused Problem Solver</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-content reveal-up">
+            <div class="about-text">
+              <p>
+                I'm a Computer Science graduate with a focused interest in <strong>Cloud Engineering</strong> and <strong>DevOps practices</strong>. My journey started with understanding how applications move from development to production, and evolved into building infrastructure that's scalable, reliable, and automated.
+              </p>
+              <p>
+                I enjoy working with <strong>AWS</strong> to design cloud architectures, using <strong>Terraform</strong> to codify infrastructure, and leveraging <strong>GitLab CI/CD</strong> to automate delivery pipelines. I'm comfortable with <strong>Linux</strong> administration, containerization with <strong>Docker</strong>, and orchestration with <strong>Kubernetes</strong>.
+              </p>
+              <p>
+                As a fresher, I approach every challenge as a learning opportunity—whether it's debugging a failing pipeline, optimizing a VPC design, or understanding how <strong>Auto Scaling</strong> responds to load. I value clean architecture, observable systems, and documentation that helps teams move faster.
+              </p>
+            </div>
+
+            <div class="about-objectives reveal-up" style="transition-delay: 0.2s;">
+              <h3>What I'm Looking For</h3>
+              <ul class="objectives-list">
+                <li>
+                  <i data-lucide="target" aria-hidden="true"></i>
+                  <span>Entry-level Cloud Engineer or Junior DevOps Engineer role</span>
+                </li>
+                <li>
+                  <i data-lucide="book-open" aria-hidden="true"></i>
+                  <span>Teams that invest in mentorship and continuous learning</span>
+                </li>
+                <li>
+                  <i data-lucide="code" aria-hidden="true"></i>
+                  <span>Opportunities to work with production AWS infrastructure</span>
+                </li>
+                <li>
+                  <i data-lucide="users" aria-hidden="true"></i>
+                  <span>Collaborative environment with strong engineering culture</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-cards reveal-up" style="transition-delay: 0.3s;">
+            <article class="info-card">
+              <div class="card-icon">
+                <i data-lucide="graduation-cap" aria-hidden="true"></i>
+              </div>
+              <div class="card-content">
+                <h4>Education</h4>
+                <p>B.Sc. Computer Science</p>
+                <p class="card-detail">Sadakathullah Appa College, Tirunelveli (2023–2026)</p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="card-icon">
+                <i data-lucide="award" aria-hidden="true"></i>
+              </div>
+              <div class="card-content">
+                <h4>Certification</h4>
+                <p>Cloud with DevOps</p>
+                <p class="card-detail">Cloud Computing & DevOps Fundamentals</p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="card-icon">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+              </div>
+              <div class="card-content">
+                <h4>Location</h4>
+                <p>Tamil Nadu, India</p>
+                <p class="card-detail">Open to Relocation / Remote</p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="card-icon">
+                <i data-lucide="clock" aria-hidden="true"></i>
+              </div>
+              <div class="card-content">
+                <h4>Availability</h4>
+                <p>Immediate</p>
+                <p class="card-detail">Full-time | Contract | Internship</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 3: TECHNICAL EXPERTISE ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Technical Expertise</p>
+          <h2 class="section-title" id="skills-title">Technologies I Work With</h2>
+          <p class="section-subtitle reveal-up">Hands-on experience with cloud infrastructure, automation tools, and modern DevOps practices.</p>
+        </header>
+
+        <div class="skills-container">
+          <!-- Cloud Platforms -->
+          <div class="skill-category reveal-up" data-category="cloud">
+            <div class="category-header">
+              <div class="category-icon" aria-hidden="true">
+                <i data-lucide="cloud" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3>Cloud Platforms</h3>
+                <p class="category-desc">AWS services for compute, storage, networking, and serverless</p>
+              </div>
+            </div>
+            <div class="skill-cloud" id="skillCloud"></div>
+            <div class="skill-badges" id="cloudBadges">
+              <span class="skill-badge" data-skill="AWS">AWS</span>
+              <span class="skill-badge" data-skill="EC2">EC2</span>
+              <span class="skill-badge" data-skill="VPC">VPC</span>
+              <span class="skill-badge" data-skill="IAM">IAM</span>
+              <span class="skill-badge" data-skill="S3">S3</span>
+              <span class="skill-badge" data-skill="EBS">EBS</span>
+              <span class="skill-badge" data-skill="EFS">EFS</span>
+              <span class="skill-badge" data-skill="ALB">ALB</span>
+              <span class="skill-badge" data-skill="Auto Scaling">Auto Scaling</span>
+              <span class="skill-badge" data-skill="CloudWatch">CloudWatch</span>
+              <span class="skill-badge" data-skill="Lambda">Lambda</span>
+              <span class="skill-badge" data-skill="Route 53">Route 53</span>
+            </div>
+          </div>
+
+          <!-- DevOps & Automation -->
+          <div class="skill-category reveal-up" data-category="devops">
+            <div class="category-header">
+              <div class="category-icon" aria-hidden="true">
+                <i data-lucide="git-branch" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3>DevOps & Automation</h3>
+                <p class="category-desc">Infrastructure as Code, CI/CD, and container orchestration</p>
+              </div>
+            </div>
+            <div class="skill-cloud" id="skillDevOps"></div>
+            <div class="skill-badges" id="devopsBadges">
+              <span class="skill-badge" data-skill="Terraform">Terraform</span>
+              <span class="skill-badge" data-skill="Git">Git</span>
+              <span class="skill-badge" data-skill="GitLab">GitLab</span>
+              <span class="skill-badge" data-skill="GitLab CI/CD">GitLab CI/CD</span>
+              <span class="skill-badge" data-skill="Docker">Docker</span>
+              <span class="skill-badge" data-skill="Kubernetes">Kubernetes</span>
+            </div>
+          </div>
+
+          <!-- Operating Systems & Tools -->
+          <div class="skill-category reveal-up" data-category="tools">
+            <div class="category-header">
+              <div class="category-icon" aria-hidden="true">
+                <i data-lucide="terminal" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3>OS & Databases</h3>
+                <p class="category-desc">System administration and relational database fundamentals</p>
+              </div>
+            </div>
+            <div class="skill-cloud" id="skillTools"></div>
+            <div class="skill-badges" id="toolsBadges">
+              <span class="skill-badge" data-skill="Linux">Linux</span>
+              <span class="skill-badge" data-skill="Ubuntu">Ubuntu</span>
+              <span class="skill-badge" data-skill="MySQL">MySQL</span>
+              <span class="skill-badge" data-skill="SQL">SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proficiency disclaimer -->
+        <p class="proficiency-note reveal-up">
+          <i data-lucide="info" aria-hidden="true"></i>
+          Skills represent hands-on project experience and active learning. No expert-level proficiency claimed.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 4: FEATURED PROJECTS ============ -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Featured Projects</p>
+          <h2 class="section-title" id="projects-title">Infrastructure & Automation Work</h2>
+          <p class="section-subtitle reveal-up">Hands-on projects demonstrating cloud architecture, IaC, and containerized deployments.</p>
+        </header>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project cards will be rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 5: CLOUD ARCHITECTURE PLAYGROUND ============ -->
+    <section class="section" id="architecture" aria-labelledby="architecture-title">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Interactive Architecture</p>
+          <h2 class="section-title" id="architecture-title">Cloud Architecture Playground</h2>
+          <p class="section-subtitle reveal-up">Explore a visual AWS infrastructure flow. Hover nodes for details, click to expand.</p>
+        </header>
+
+        <div class="architecture-container reveal-up">
+          <div class="architecture-canvas" id="architectureCanvas"></div>
+          <div class="architecture-legend" id="architectureLegend"></div>
+          <div class="architecture-info" id="architectureInfo">
+            <h3>Select a Component</h3>
+            <p>Click on any node in the diagram to view detailed information about that AWS service and its role in the architecture.</p>
+          </div>
+        </div>
+
+        <p class="architecture-disclaimer reveal-up">
+          <i data-lucide="info" aria-hidden="true"></i>
+          This is an educational visualization. Not a live AWS environment.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 6: DEVOPS WORKFLOW ============ -->
+    <section class="section section-alt" id="workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">How I Ship</p>
+          <h2 class="section-title" id="workflow-title">DevOps Workflow Pipeline</h2>
+          <p class="section-subtitle reveal-up">A typical CI/CD automation flow from code commit to production deployment.</p>
+        </header>
+
+        <div class="workflow-container reveal-up">
+          <div class="workflow-canvas" id="workflowCanvas"></div>
+          <div class="workflow-steps" id="workflowSteps"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 7: LEARNING JOURNEY ============ -->
+    <section class="section" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Learning Journey</p>
+          <h2 class="section-title" id="journey-title">From Computer Science to Cloud & DevOps</h2>
+        </header>
+
+        <div class="timeline-container reveal-up">
+          <div class="timeline-line" aria-hidden="true"></div>
+          <div class="timeline" id="timeline">
+            <!-- Timeline items rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 8: GITHUB ACTIVITY ============ -->
+    <section class="section section-alt" id="github" aria-labelledby="github-title">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Code & Projects</p>
+          <h2 class="section-title" id="github-title">GitHub Activity</h2>
+          <p class="section-subtitle reveal-up">Live data from GitHub API. Public repositories and profile information.</p>
+        </header>
+
+        <div class="github-container">
+          <div class="github-profile reveal-up">
+            <div class="github-header">
+              <i data-lucide="github" class="github-logo" aria-hidden="true"></i>
+              <div>
+                <h3>syedibrahimdev20-bot</h3>
+                <p class="github-bio" id="githubBio">Loading profile...</p>
+              </div>
+            </div>
+
+            <div class="github-stats" id="githubStats">
+              <div class="stat-card">
+                <span class="stat-value" id="statRepos">—</span>
+                <span class="stat-label">Public Repos</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value" id="statFollowers">—</span>
+                <span class="stat-label">Followers</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value" id="statFollowing">—</span>
+                <span class="stat-label">Following</span>
+              </div>
+            </div>
+
+            <a href="https://github.com/syedibrahimdev20-bot" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block github-cta">
+              <i data-lucide="external-link" aria-hidden="true"></i>
+              <span>Visit GitHub Profile</span>
+            </a>
+          </div>
+
+          <div class="github-repos reveal-up">
+            <h3>Recent Repositories</h3>
+            <div class="repos-list" id="reposList">
+              <div class="repo-skeleton"></div>
+              <div class="repo-skeleton"></div>
+              <div class="repo-skeleton"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 9: RESUME / CAREER CTA ============ -->
+    <section class="section" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-cta reveal-up">
+          <div class="resume-content">
+            <i data-lucide="file-text" class="resume-icon" aria-hidden="true"></i>
+            <h2 class="section-title" id="resume-title">Let's Build Something Reliable in the Cloud</h2>
+            <p class="resume-desc">Download my resume to explore my technical background, projects, and skills in detail.</p>
+            <div class="resume-actions">
+              <a href="./Syed_Ibrahim_Cloud_Engineer_Resume.pdf" class="btn btn-primary btn-lg" download>
+                <i data-lucide="download" aria-hidden="true"></i>
+                <span>Download Resume</span>
+              </a>
+              <a href="https://github.com/syedibrahimdev20-bot" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+                <i data-lucide="github" aria-hidden="true"></i>
+                <span>View GitHub</span>
+              </a>
+              <a href="https://linkedin.com/in/syed-ibrahim-dev" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+                <i data-lucide="linkedin" aria-hidden="true"></i>
+                <span>Connect on LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 10: CONTACT ============ -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title" id="contact-title">Let's Connect</h2>
+          <p class="section-subtitle reveal-up">I'm currently looking for opportunities in Cloud and DevOps engineering. Feel free to reach out.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal-up">
+            <h3>Get in Touch</h3>
+            <ul class="contact-list">
+              <li>
+                <div class="contact-icon" aria-hidden="true">
+                  <i data-lucide="mail" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:syed.ibrahim.dev20@gmail.com">syed.ibrahim.dev20@gmail.com</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon" aria-hidden="true">
+                  <i data-lucide="linkedin" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://linkedin.com/in/syed-ibrahim-dev" target="_blank" rel="noopener noreferrer">linkedin.com/in/syed-ibrahim-dev</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon" aria-hidden="true">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/syedibrahimdev20-bot" target="_blank" rel="noopener noreferrer">github.com/syedibrahimdev20-bot</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon" aria-hidden="true">
+                  <i data-lucide="map-pin" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span>Tamil Nadu, India</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal-up" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your name">
+                <span class="form-error" id="nameError" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="your@email.com">
+                <span class="form-error" id="emailError" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="subject" name="subject" required placeholder="Project inquiry, job opportunity, etc.">
+              <span class="form-error" id="subjectError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project, role, or just say hi..."></textarea>
+              <span class="form-error" id="messageError" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block form-submit" id="formSubmit">
+              <span class="submit-text">
+                <i data-lucide="send" aria-hidden="true"></i>
+                Send Message
+              </span>
+              <span class="submit-loading" aria-hidden="true">
+                <i data-lucide="loader-2" class="spin" aria-hidden="true"></i>
+                Sending...
+              </span>
+            </button>
+
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <p class="footer-name">SYED IBRAHIM</p>
+          <p class="footer-title">AWS Cloud Engineer | DevOps Engineer | Junior DevOps Engineer</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#journey">Journey</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-social">
+          <a href="https://github.com/syedibrahimdev20-bot" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i data-lucide="github" aria-hidden="true"></i>
+          </a>
+          <a href="https://linkedin.com/in/syed-ibrahim-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i data-lucide="linkedin" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:syed.ibrahim.dev20@gmail.com" aria-label="Email">
+            <i data-lucide="mail" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="currentYear"></span> Syed Ibrahim. Built with vanilla JS, Three.js, GSAP &amp; Lenis.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT DETAILS MODAL ============ -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+      <div class="modal-body" id="modalBody">
+        <!-- Filled dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Architecture Detail Panel -->
+  <div class="arch-detail-panel" id="archDetailPanel" role="dialog" aria-modal="true" aria-labelledby="archDetailTitle" hidden>
+    <button class="arch-detail-close" id="archDetailClose" aria-label="Close details">
+      <i data-lucide="x" aria-hidden="true"></i>
+    </button>
+    <div class="arch-detail-content" id="archDetailContent"></div>
+  </div>
+
+  <script type="module">
+// Set EmailJS configuration from backend environment
+const CONFIG = {
+  emailjs: {
+    serviceId: 'service_6csp28c',
+    templateId: 'template_t0x8mh6',
+    publicKey: 'YOUR_PUBLIC_KEY_HERE'
+  }
+};
+
+// Load EmailJS if available
+if (typeof emailjs === 'undefined') {
+  const script = document.createElement('script');
+  script.src = 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js';
+  script.onload = () => {
+    if (typeof emailjs !== 'undefined') {
+      emailjs.init(CONFIG.emailjs.publicKey);
+    }
+  };
+  document.head.appendChild(script);
+} else {
+  emailjs.init(CONFIG.emailjs.publicKey);
+}
+
+// Load main portfolio script
+const script = document.createElement('script');
+script.type = 'module';
+script.src = 'script.js';
+document.body.appendChild(script);
+</script>
+</body>
+</html>
